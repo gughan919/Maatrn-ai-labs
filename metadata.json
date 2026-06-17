@@ -1,0 +1,6 @@
+{
+  "name": "Maatrm AI Labs",
+  "description": "A premium AI startup website for Maatrm AI Labs offering AI automation, agents, and custom AI solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
